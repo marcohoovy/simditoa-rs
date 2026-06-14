@@ -1,0 +1,46 @@
+[package]
+name = "simditoa"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+heapless = "0.9.3"
+simditoa-sys = { path = "../simditoa-sys" }
+
+[dev-dependencies]
+criterion = { version = "0.8.2", features = ["html_reports"] }
+rand = "0.10.1"
+
+# U64 Benchmarks
+[[bench]]
+name = "u64_heapless"
+harness = false
+
+[[bench]]
+name = "u64_to_std"
+harness = false
+
+[[bench]]
+name = "u64_random_heapless"
+harness = false
+
+[[bench]]
+name = "u64_random_std"
+harness = false
+
+# I64 Benchmarks
+[[bench]]
+name = "i64_heapless"
+harness = false
+
+[[bench]]
+name = "i64_to_std"
+harness = false
+
+[[bench]]
+name = "i64_random_heapless"
+harness = false
+
+[[bench]]
+name = "i64_random_std"
+harness = false

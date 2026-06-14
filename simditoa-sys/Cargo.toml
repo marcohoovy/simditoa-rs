@@ -1,0 +1,35 @@
+[package]
+name = "simditoa-sys"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[build-dependencies]
+bindgen = "0.72.1"
+cc = "1.2.64"
+
+[dev-dependencies]
+criterion = { version = "0.8.2", features = ["html_reports"] }
+rand = "0.10.1"
+
+[[bench]]
+name = "conversion"
+harness = false
+
+[[bench]]
+name = "std_conversion"
+harness = false
+
+[[bench]]
+name = "convert_to_str"
+harness = false
+
+
+[[bench]]
+name = "random_to_std"
+harness = false
+
+[[bench]]
+name = "random_convert"
+harness = false

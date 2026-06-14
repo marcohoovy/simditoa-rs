@@ -1,0 +1,3 @@
+[workspace]
+members = ["simditoa","simditoa-sys"]
+resolver = "3"
