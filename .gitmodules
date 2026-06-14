@@ -1,0 +1,3 @@
+[submodule "simditoa-sys/simditoa"]
+	path = simditoa-sys/simditoa
+	url = https://github.com/simditoa/simditoa
