@@ -25,6 +25,7 @@ fn main() {
         .clang_arg("-std=c++17")
         .enable_cxx_namespaces()
         .parse_callbacks(Box::new(bindgen::CargoCallbacks::new()))
+        .use_core()
         .generate()
         .expect("Unable to generate bindings");
 

@@ -1,4 +1,3 @@
-
 macro_rules! add_impl {
     (#internal, $target:ty) => {
         /// Convert to a custom sized heapless string
@@ -9,7 +8,7 @@ macro_rules! add_impl {
     };
 
     (unsigned $target:ty) => {
-        
+
         impl UnsignedToStr for $target {
             /// Convert to a generic max size heapless string
             /// This internally re-casts to 64 bit then the string conversion
@@ -23,7 +22,7 @@ macro_rules! add_impl {
     };
 
     (signed $target:ty) => {
-        
+
         impl SignedNumberToStr for $target {
             /// Convert to a generic max size heapless string
             /// This internally re-casts to 64 bit then the string conversion

@@ -44,3 +44,8 @@ harness = false
 [[bench]]
 name = "i64_random_std"
 harness = false
+
+# Group Benchmarks
+[[bench]]
+name = "i64_std_simid_compare"
+harness = false
