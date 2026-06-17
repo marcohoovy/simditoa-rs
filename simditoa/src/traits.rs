@@ -11,9 +11,9 @@ pub trait UnsignedToStr: Sized {
         self.to_sized_heapless()
     }
     /// Convert to a custom sized heapless string
-    /// 
+    ///
     /// This expects the `LEN` to be 20+ if this requirement is not set the string will be empty, if you are unsure set it to 21 or `to_heapless`
-    /// 
+    ///
     /// Useful if you to add extra bits onto the string without creating a new heapless::String
     fn to_sized_heapless<const LEN: usize>(self) -> String<LEN>;
 }
@@ -25,9 +25,9 @@ pub trait SignedNumberToStr: Sized {
         self.to_sized_heapless()
     }
     /// Convert to a custom sized heapless string
-    /// 
+    ///
     /// This expects the `LEN` to be 20+ if this requirement is not set the string will be empty, if you are unsure set it to 21 or `to_heapless`
-    /// 
+    ///
     /// Useful if you to add extra bits onto the string without creating a new heapless::String
     fn to_sized_heapless<const LEN: usize>(self) -> String<LEN>;
 }
@@ -58,9 +58,6 @@ impl UnsignedToStr for u64 {
 }
 
 impl SignedNumberToStr for i64 {
-    fn to_heapless(self) -> String<SIGNED_BUFFER> {
-        self.to_sized_heapless()
-    }
     /// This expects the `LEN` to be 20+, if you are unsure set it to 21 or use `to_heapless`
     /// Useful if you to add extra bits onto the string without creating a new heapless::String
     fn to_sized_heapless<const LEN: usize>(self) -> String<LEN> {

@@ -23,12 +23,12 @@ Works with all int types expect 128 bit numbers & floating points
 ```rust
 let data: Vec<u64> = vec![123,54235,12356,3451234,463214];
 
-let strings = batch_with_opts(data, BatchOpts::default());
+let strings = batch_with_opts(&data, BatchOpts::default());
 ```
 
 ### Batch API (Explicit Variant selection)
 ```rust
 let data: Vec<u64> = vec![123,54235,12356,3451234,463214];
 
-let strings = batch_with_varient(data, BatchVariant::Heterogeneous);
+let strings = batch_with_varient(&data, BatchVariant::Heterogeneous);
 ```
